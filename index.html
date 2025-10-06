@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Historical Quiz Challenge - Indian History</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts for modern typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Roboto&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="quiz-container">
+    
+    <!-- Unique Header with Logo & Title -->
+    <header class="quiz-header">
+      <img src="C:\Users\OWNER\Downloads" alt="History Icon" class="quiz-logo" />
+      <h1 class="quiz-title">Historical Quiz Challenge</h1>
+      <p class="quiz-subtitle">Test your knowledge on Indian History!</p>
+    </header>
+    
+    <!-- Progress bar -->
+    <div class="quiz-progress">
+      <div class="progress-bar" id="progressBar"></div>
+      <span id="progressText">Question 1 of 30</span>
+    </div>
+    
+    <div class="timer">⏳ Time Left: <span id="time">30</span>s</div>
+    
+    <div class="question">Question will appear here</div>
+    
+    <div class="options"></div>
+    
+    <div class="result">Your score: <span id="score">0</span> out of <span id="total">0</span></div>
+    
+    <button class="restart-btn">Restart Quiz</button>
+
+    <!-- Footer with inspirational quote -->
+    <footer class="quiz-footer">
+      <p>"Those who do not remember the past are condemned to repeat it." – George Santayana</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
